@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/Gauri945/DSA_QUESTIONS/tree/master/0001-two-sum) |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/Gauri945/DSA_QUESTIONS/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0031-next-permutation](https://github.com/Gauri945/DSA_QUESTIONS/tree/master/0031-next-permutation) |
 | [0045-jump-game-ii](https://github.com/Gauri945/DSA_QUESTIONS/tree/main/0045-jump-game-ii/) | Medium |
 | [0047-permutations-ii](https://github.com/Gauri945/DSA_QUESTIONS/tree/main/0047-permutations-ii/) | Medium |
@@ -188,6 +189,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/Gauri945/DSA_QUESTIONS/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0031-next-permutation](https://github.com/Gauri945/DSA_QUESTIONS/tree/master/0031-next-permutation) |
 | [0088-merge-sorted-array](https://github.com/Gauri945/DSA_QUESTIONS/tree/master/0088-merge-sorted-array) |
 | [0165-compare-version-numbers](https://github.com/Gauri945/DSA_QUESTIONS/tree/main/0165-compare-version-numbers/) | Medium |
