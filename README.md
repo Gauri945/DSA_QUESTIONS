@@ -85,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0009-palindrome-number](https://github.com/Gauri945/DSA_QUESTIONS/tree/master/0009-palindrome-number) |
+| [0012-integer-to-roman](https://github.com/Gauri945/DSA_QUESTIONS/tree/main/0012-integer-to-roman/) | Medium |
 | [0043-multiply-strings](https://github.com/Gauri945/DSA_QUESTIONS/tree/main/0043-multiply-strings/) | Medium |
 | [0050-powx-n](https://github.com/Gauri945/DSA_QUESTIONS/tree/master/0050-powx-n) |
 | [0062-unique-paths](https://github.com/Gauri945/DSA_QUESTIONS/tree/master/0062-unique-paths) |
@@ -136,6 +137,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0008-string-to-integer-atoi](https://github.com/Gauri945/DSA_QUESTIONS/tree/main/0008-string-to-integer-atoi/) | Medium |
+| [0012-integer-to-roman](https://github.com/Gauri945/DSA_QUESTIONS/tree/main/0012-integer-to-roman/) | Medium |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Gauri945/DSA_QUESTIONS/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/Gauri945/DSA_QUESTIONS/tree/main/0030-substring-with-concatenation-of-all-words/) | Hard |
 | [0043-multiply-strings](https://github.com/Gauri945/DSA_QUESTIONS/tree/main/0043-multiply-strings/) | Medium |
@@ -159,6 +161,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/Gauri945/DSA_QUESTIONS/tree/master/0001-two-sum) |
+| [0012-integer-to-roman](https://github.com/Gauri945/DSA_QUESTIONS/tree/main/0012-integer-to-roman/) | Medium |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Gauri945/DSA_QUESTIONS/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/Gauri945/DSA_QUESTIONS/tree/main/0030-substring-with-concatenation-of-all-words/) | Hard |
 | [0202-happy-number](https://github.com/Gauri945/DSA_QUESTIONS/tree/main/0202-happy-number/) | Easy |
